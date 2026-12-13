@@ -40,7 +40,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .sidebar-content { flex: 1; padding: 42px 15px 0; overflow-y: auto; }
 .sidebar-section-title { color: #6d7892; font-size: 10px; font-weight: 700; letter-spacing: 1px; line-height: 16px; padding: 0 13px; margin-bottom: 12px; }
 .main-nav, .lists-nav { display: flex; flex-direction: column; gap: 4px; }
-.nav-item { width: 100%; display: flex; align-items: center; gap: 11px; padding: 0 13px; min-height: 43px; border: 0; border-radius: 8px; background: transparent; color: #929db4; text-align: left; font-size: 13px; font-weight: 500; white-space: nowrap; transition: color .18s, background .18s; }
+.nav-item { width: 100%; display: flex; align-items: center; gap: 11px; padding: 0 13px; min-height: 43px; border: 0; border-radius: 8px; background: transparent; color: #929db4; text-align: left; font-size: 14px; font-weight: 500; white-space: nowrap; transition: color .18s, background .18s; }
 .nav-item > svg { flex: 0 0 auto; stroke-width: 1.75; }
 .nav-item > span:nth-child(2) { flex: 1; overflow: hidden; text-overflow: ellipsis; }
 .nav-item:hover { color: #e4ddff; background: #1a2031; }
@@ -70,8 +70,8 @@ kbd { display: inline-grid; place-items: center; min-width: 19px; height: 19px; 
 .profile:hover { background: #191f2e; }
 .avatar { width: 33px; height: 33px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; color: #f4ebff; background: linear-gradient(140deg, #a787fb 0%, #7153c2 65%, #4d3a93 100%); font-size: 11px; font-weight: 700; box-shadow: 0 0 0 2px #26243e; }
 .profile > span:nth-child(2) { flex: 1; min-width: 0; }
-.profile strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #e5e8f3; font-size: 11px; font-weight: 600; }
-.profile small { display: block; margin-top: 4px; color: #76829e; font-size: 9px; white-space: nowrap; }
+.profile strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #e5e8f3; font-size: 12px; font-weight: 600; }
+.profile small { display: block; margin-top: 4px; color: #76829e; font-size: 10px; white-space: nowrap; }
 .profile > svg { width: 17px; height: 17px; }
 
 .workspace { margin-left: 244px; min-height: 100vh; }
@@ -84,7 +84,7 @@ kbd { display: inline-grid; place-items: center; min-width: 19px; height: 19px; 
 .search-box { width: 243px; height: 36px; display: flex; align-items: center; gap: 9px; padding: 0 9px 0 11px; border: 1px solid #282f41; border-radius: 7px; background: #161b29; color: #75829e; }
 .search-box:focus-within { border-color: #8e72ed; }
 .search-box > svg { flex: 0 0 auto; width: 17px; height: 17px; stroke-width: 1.8; }
-.search-box input { width: 100%; min-width: 0; outline: none; border: 0; background: transparent; color: #e9eafa; font-size: 11px; }
+.search-box input { width: 100%; min-width: 0; outline: none; border: 0; background: transparent; color: #e9eafa; font-size: 12px; }
 .search-box input::placeholder { color: #77829c; }
 .search-box input:focus-visible { outline: none; }
 .search-box kbd { flex: 0 0 auto; }
@@ -368,52 +368,52 @@ textarea.form-input { resize: vertical; min-height: 65px; }
   .sidebar { width: 260px; }
   .workspace { margin-left: 260px; }
   .topbar { padding: 0 40px; height: 74px; }
-  .main-content { padding: 28px 40px 24px; }
+  .main-content { padding: 22px 40px 24px; }
   .brand { margin-left: 31px; }
   .sidebar-content { padding-left: 18px; padding-right: 18px; }
   .sidebar-bottom { padding-left: 20px; padding-right: 20px; }
   .profile { width: calc(100% + 40px); margin-left: -20px; padding: 0 24px; }
-  .page-heading { margin-bottom: 28px; }
+  .page-heading { margin-bottom: 20px; }
   .page-heading h1 { font-size: 36px; }
   .page-heading p { font-size: 13px; }
-  .stats-grid { gap: 20px; margin-bottom: 27px; }
-  .stat-card { height: 94px; padding: 0 18px; gap: 15px; }
+  .stats-grid { gap: 20px; margin-bottom: 20px; }
+  .stat-card { height: 88px; padding: 0 18px; gap: 15px; }
   .stat-icon { width: 43px; height: 43px; }
   .stat-content > span { font-size: 12px; }
   .stat-content > strong { font-size: 25px; }
-  .stat-content small { font-size: 9px; }
+  .stat-content small { font-size: 10px; }
   .dashboard-grid { grid-template-columns: minmax(0, 1fr) 310px; gap: 25px; }
-  .tasks-heading { padding: 22px 22px 15px; }
-  .tasks-heading h2, .card-heading h2 { font-size: 15px; }
-  .task-tabs { margin: 0 22px; min-height: 45px; }
+  .tasks-heading { padding: 19px 22px 13px; }
+  .tasks-heading h2, .card-heading h2 { font-size: 16px; }
+  .task-tabs { margin: 0 22px; min-height: 42px; }
   .task-tabs > button { font-size: 12px; }
   .task-tabs > button > span { font-size: 10px; }
-  .group-heading { padding-left: 22px; padding-right: 22px; height: 33px; }
+  .group-heading { padding-left: 22px; padding-right: 22px; height: 28px; }
   .group-heading > button { font-size: 10px; }
   .group-heading > span { font-size: 9px; }
   .group-count { font-size: 9px; }
-  .task-row { min-height: 58px; padding: 7px 17px 7px 22px; gap: 11px; }
-  .task-title { font-size: 12px; line-height: 16px; }
-  .task-meta { margin-top: 6px; gap: 10px; }
-  .list-tag, .task-date { font-size: 9px; }
-  .priority { width: 61px; height: 22px; font-size: 9px; }
-  .quick-add { min-height: 51px; padding: 0 22px; font-size: 12px; }
-  .tasks-footer { height: 39px; padding: 0 22px; font-size: 9px; }
-  .right-rail { gap: 19px; }
-  .progress-card { padding: 17px 18px 14px; min-height: 179px; }
+  .task-row { min-height: 52px; padding: 6px 17px 6px 22px; gap: 11px; }
+  .task-title { font-size: 13px; line-height: 17px; }
+  .task-meta { margin-top: 5px; gap: 10px; }
+  .list-tag, .task-date { font-size: 10px; }
+  .priority { width: 64px; height: 22px; font-size: 9px; }
+  .quick-add { min-height: 48px; padding: 0 22px; font-size: 12px; }
+  .tasks-footer { height: 36px; padding: 0 22px; font-size: 9px; }
+  .right-rail { gap: 16px; }
+  .progress-card { padding: 15px 18px 12px; min-height: 165px; }
   .progress-content { gap: 19px; }
-  .progress-ring, .progress-ring > svg { width: 95px; height: 95px; }
+  .progress-ring, .progress-ring > svg { width: 88px; height: 88px; }
   .progress-info > strong { font-size: 18px; }
   .progress-info p { font-size: 10px; }
   .progress-encouragement, .progress-footer { font-size: 9px; }
-  .calendar-card { padding: 15px 17px 0; }
-  .calendar-card .card-heading { margin-bottom: 9px; }
-  .calendar-weekdays > span { font-size: 9px; line-height: 20px; }
-  .calendar-day, .calendar-empty { height: 29px; font-size: 10px; }
-  .calendar-footer { width: calc(100% + 34px); margin-left: -17px; padding: 0 17px; height: 39px; font-size: 9px; }
-  .upcoming-card { padding: 12px 17px 8px; }
-  .upcoming-task { min-height: 49px; gap: 9px; }
-  .upcoming-task strong { font-size: 10px; }
+  .calendar-card { padding: 13px 17px 0; }
+  .calendar-card .card-heading { margin-bottom: 7px; }
+  .calendar-weekdays > span { font-size: 9px; line-height: 18px; }
+  .calendar-day, .calendar-empty { height: 25px; font-size: 10px; }
+  .calendar-footer { width: calc(100% + 34px); margin-left: -17px; padding: 0 17px; height: 35px; font-size: 9px; }
+  .upcoming-card { padding: 10px 17px 7px; }
+  .upcoming-task { min-height: 45px; gap: 9px; }
+  .upcoming-task strong { font-size: 11px; }
   .upcoming-task small { font-size: 9px; }
   .quote p { font-size: 9px; }
   .main-footer { font-size: 9px; margin-top: 23px; }
@@ -424,7 +424,7 @@ textarea.form-input { resize: vertical; min-height: 65px; }
   .main-content { padding-left: 50px; padding-right: 50px; }
   .topbar { padding-left: 50px; padding-right: 50px; }
   .dashboard-grid { grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; }
-  .task-row { min-height: 62px; }
+  .task-row { min-height: 56px; }
   .task-title { font-size: 13px; }
   .list-tag, .task-date { font-size: 10px; }
 }
@@ -511,9 +511,9 @@ textarea.form-input { resize: vertical; min-height: 65px; }
   .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stat-content small { display: inline; }
   .task-row { min-height: 58px; padding-left: 15px; padding-right: 12px; gap: 9px; }
-  .task-title { font-size: 11px; }
+  .task-title { font-size: 12px; }
   .task-meta { gap: 8px; }
-  .priority { width: 53px; font-size: 8px; }
+  .priority { width: 53px; font-size: 9px; }
   .tasks-heading, .group-heading, .quick-add, .tasks-footer { padding-left: 15px; padding-right: 15px; }
   .task-tabs { margin: 0 15px; }
 }
@@ -565,7 +565,7 @@ textarea.form-input { resize: vertical; min-height: 65px; }
   .calendar-controls .icon-button > svg { width: 14px; height: 14px; }
   .calendar-footer { width: calc(100% + 16px); margin-left: -8px; padding: 0 8px; font-size: 7px; }
   .calendar-weekdays > span { font-size: 8px; }
-  .calendar-day, .calendar-empty { height: 26px; font-size: 8px; }
+  .calendar-day, .calendar-empty { height: 26px; font-size: 9px; }
   .upcoming-card { padding: 9px 8px 6px; }
   .upcoming-task { gap: 5px; }
   .upcoming-icon { width: 24px; height: 24px; }

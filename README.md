@@ -1,6 +1,8 @@
 # Remindly
 
-A calmer way to organize your tasks, build better habits, and make room for what matters. Built with React, TypeScript, Vite, and Lucide icons; ready for Vercel.
+A calmer way to organize your tasks, build better habits, and make room for what matters. Built with React, TypeScript, Vite, and Lucide icons; deployed on Vercel.
+
+Live: [task-reminders-lovat.vercel.app](https://task-reminders-lovat.vercel.app)
 
 ## Run locally
 
